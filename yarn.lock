@@ -106,7 +106,7 @@ __metadata:
     "@nomiclabs/hardhat-solhint": "npm:^3.1.0"
     "@nomiclabs/hardhat-truffle5": "npm:^2.0.7"
     "@nomiclabs/hardhat-waffle": "npm:^2.0.3"
-    "@nomiclabs/hardhat-web3": "npm:^2.0.0"
+    "@nomiclabs/hardhat-web3": "npm:^2.1.0"
     "@openzeppelin-0.5/contracts": "npm:@openzeppelin/contracts@2.5.1"
     "@openzeppelin-4.5/contracts": "npm:@openzeppelin/contracts@4.5.0"
     "@openzeppelin-4.7/contracts": "npm:@openzeppelin/contracts@4.7.1"
@@ -6037,15 +6037,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nomiclabs/hardhat-web3@npm:^2.0.0":
-  version: 2.0.0
-  resolution: "@nomiclabs/hardhat-web3@npm:2.0.0"
-  dependencies:
-    "@types/bignumber.js": "npm:^5.0.0"
+"@nomiclabs/hardhat-web3@npm:^2.1.0":
+  version: 2.1.0
+  resolution: "@nomiclabs/hardhat-web3@npm:2.1.0"
   peerDependencies:
-    hardhat: ^2.0.0
+    hardhat: ^2.26.0
     web3: ^1.0.0-beta.36
-  checksum: 10c0/4da5de2c065a52633607e9ed95521d2bd11839f3405c2265aad2ccbf3baa7dd282f96015ba23f651ee643e27a81ab7f94f7ed9e0eb585c2cad49278c991ca35a
+  checksum: 10c0/1bd602ebb918d4bf2f3803e28381e5d6f12d00458f8616524e44543273d2adadf05b4478c2036566a0e7d74a91c0791f979219a27dccc0511646a963ce58e73b
   languageName: node
   linkType: hard
 
@@ -8068,15 +8066,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/bignumber.js@npm:^5.0.0":
-  version: 5.0.0
-  resolution: "@types/bignumber.js@npm:5.0.0"
-  dependencies:
-    bignumber.js: "npm:*"
-  checksum: 10c0/fc8d0639b4e497712befeebcec98f1ff5cd56bd4ffe44baeb7dc90060c80adefb35cf2c6ace0b69ab094c03e5139873935fbb3c7d11d500bd627cd252685aaac
-  languageName: node
-  linkType: hard
-
 "@types/bn.js@npm:^4.11.3":
   version: 4.11.6
   resolution: "@types/bn.js@npm:4.11.6"
@@ -9958,17 +9947,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"bignumber.js@npm:*, bignumber.js@npm:^9.0.0, bignumber.js@npm:^9.0.1, bignumber.js@npm:^9.1.0, bignumber.js@npm:^9.1.2":
-  version: 9.1.2
-  resolution: "bignumber.js@npm:9.1.2"
-  checksum: 10c0/e17786545433f3110b868725c449fa9625366a6e675cd70eb39b60938d6adbd0158cb4b3ad4f306ce817165d37e63f4aa3098ba4110db1d9a3b9f66abfbaf10d
-  languageName: node
-  linkType: hard
-
 "bignumber.js@npm:^7.2.1":
   version: 7.2.1
   resolution: "bignumber.js@npm:7.2.1"
   checksum: 10c0/7e2cb10cdc1991696666b129f3b888c44a5e35bd3a5e990b2d2c934c7bc6863fb42b45fdea830484ca0d9e0b9a70d15e1d43fcd03a0e04326612b8e3ac76a0ae
+  languageName: node
+  linkType: hard
+
+"bignumber.js@npm:^9.0.0, bignumber.js@npm:^9.0.1, bignumber.js@npm:^9.1.0, bignumber.js@npm:^9.1.2":
+  version: 9.1.2
+  resolution: "bignumber.js@npm:9.1.2"
+  checksum: 10c0/e17786545433f3110b868725c449fa9625366a6e675cd70eb39b60938d6adbd0158cb4b3ad4f306ce817165d37e63f4aa3098ba4110db1d9a3b9f66abfbaf10d
   languageName: node
   linkType: hard
 
